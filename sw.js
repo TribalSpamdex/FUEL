@@ -1,4 +1,4 @@
-const VERSION="0.1.2", CACHE="fuel-v"+VERSION, FILES=["./index.html","./recipes.js","./manifest.webmanifest","./icon.svg"];
+const VERSION="0.1.3", CACHE="fuel-v"+VERSION, FILES=["./index.html","./recipes.js","./manifest.webmanifest","./icon.svg"];
 self.addEventListener("install",e=>e.waitUntil((async()=>{const c=await caches.open(CACHE);try{const responses=await Promise.all(FILES.map(async file=>{const url=new URL(file,self.registration.scope);url.searchParams.set("release",VERSION);const r=await fetch(url,{cache:"reload"});if(!r.ok)throw Error("Missing release asset "+file);if(file==="./index.html"&&!(await r.clone().text()).includes('const VERSION="'+VERSION+'"'))throw Error("Release mismatch");return [new URL(file,self.registration.scope).href,r]}));await Promise.all(responses.map(([url,r])=>c.put(url,r)))}catch(err){await caches.delete(CACHE);throw err}})()));
 self.addEventListener("activate",e=>e.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith("fuel-")&&k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
 self.addEventListener("message",e=>{if(e.data==="SKIP_WAITING")self.skipWaiting()});

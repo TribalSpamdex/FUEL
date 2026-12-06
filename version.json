@@ -1,4 +1,4 @@
 {
-  "version": "0.1.2",
-  "notes": "Frosted charcoal and champagne glass design; all milk alternatives removed; existing affected plans migrated."
+  "version": "0.1.3",
+  "notes": "Expanded library to 306 recipes; improved portion rounding. All old recipe IDs preserved. No dairy or milk substitutes."
 }
