@@ -1,4 +1,4 @@
 {
-  "version": "0.1.4",
-  "notes": "Direct Change buttons on every meal card, non-repeating alternatives and 126 new recipes (432 total)."
+  "version": "0.2.0",
+  "notes": "Independent nutrition phases, weekly weight trends, food check-ins and recipe-preserving portion adjustments. No link to training data."
 }
