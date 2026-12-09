@@ -1,4 +1,4 @@
 {
-  "version": "0.2.0",
-  "notes": "Independent nutrition phases, weekly weight trends, food check-ins and recipe-preserving portion adjustments. No link to training data."
+  "version": "0.2.1",
+  "notes": "The plan opens on today’s local day and follows the date when reopened or left open overnight. Other days remain available to browse."
 }
