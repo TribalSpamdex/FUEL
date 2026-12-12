@@ -1,4 +1,4 @@
 {
-  "version": "0.2.1",
-  "notes": "The plan opens on today’s local day and follows the date when reopened or left open overnight. Other days remain available to browse."
+  "version": "0.2.2",
+  "notes": "Protect meal plans when storage fails, a backup is damaged, or another window has saved changes."
 }

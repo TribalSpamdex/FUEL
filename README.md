@@ -13,3 +13,9 @@ V0.2.0 adds independent nutrition planning. Open **Nutrition phases & weight tre
 Source principles: user-supplied Renaissance Diet 2.0, chapters 9–11. The numeric evidence gates and portion algorithm are FUEL implementation policies, not claims about the current RP app or measured physiology.
 
 Validation: `node tests/nutrition.test.cjs`. The FORGE repository includes `tests/rp-additions-browser.cjs`, which checks both apps together when sibling checkouts are available. Existing training data remains separate.
+
+### V0.2.2 — local data and offline installation
+
+FUEL checks that the open window still holds the latest saved version before writing. Failed saves restore the last saved state. A damaged local plan remains available to export, and invalid backups leave the current plan in place. The offline installer reads each asset as it arrives and activates only after the full release is available.
+
+Run `node tests/nutrition.test.cjs` and `node tests/storage-browser.cjs`. The browser checks use Playwright and accept a Chromium executable in `FORGE_CHROME`. They cover conflicting windows, failed saves, backup recovery and offline reopening.
